@@ -49,7 +49,8 @@
 
     <div class="buttons">
       <a class="btn small primary" href="https://arxiv.org/abs/2611.22447" target="_blank">Paper (arXiv) ↗</a>
-      <a class="btn small" href="https://github.com/byu-magicc/Minimum-Snap-Trajectories" target="_blank">GitHub: core planner library ↗</a>
+      <a class="btn small" href="https://pypi.org/project/coast-planner/" target="_blank">PyPI: coast-planner ↗</a>
+      <a class="btn small" href="https://github.com/byu-magicc/coast" target="_blank">GitHub: COAST library ↗</a>
       <a class="btn small" href="https://github.com/apd915/COAST_roscopter" target="_blank">GitHub: ROScopter integration</a>
       <a class="btn small" href="https://github.com/apd915/COAST_rosflight_ros_pkgs" target="_blank">GitHub: ROSflight packages</a>
       <a class="btn small" href="#videos">Watch videos ↓</a>
@@ -106,9 +107,10 @@
     <figcaption>A time-parameterized trajectory threading four corridors, colored by second.</figcaption>
   </figure>
 
-  <p>The planner's core trajectory-generation code lives in the MAGICC Lab's
-     <a href="https://github.com/byu-magicc/Minimum-Snap-Trajectories" target="_blank">Minimum-Snap-Trajectories</a>
-     C++ library. The ROScopter and ROSflight repositories integrate it with the autopilot and simulator.</p>
+  <p>COAST is open source: the C++17 planning engine and its Python bindings live in the MAGICC Lab's
+     <a href="https://github.com/byu-magicc/coast" target="_blank">coast</a> repository and install from
+     <a href="https://pypi.org/project/coast-planner/" target="_blank">PyPI</a> with <code>pip install coast-planner</code>.
+     The ROScopter and ROSflight repositories integrate it with the autopilot and simulator.</p>
 
   <h2>Pipeline</h2>
   <div class="flow">
@@ -181,7 +183,7 @@
 
   <h2>Next steps</h2>
   <ul>
-    <li>Release COAST as a pip-installable open-source library, and possibly a ROS package</li>
+    <li>Package COAST for ROS, building on the <a href="https://pypi.org/project/coast-planner/" target="_blank">PyPI release</a></li>
     <li>Extensive hardware flight tests indoors and outdoors</li>
     <li>Head-to-head comparisons against other state-of-the-art planners</li>
     <li>Extend the ACC paper into a journal publication</li>

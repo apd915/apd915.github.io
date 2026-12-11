@@ -580,3 +580,6 @@ canvas.scene.ready { opacity: 1; }
   }
   .article-band .article { padding: 32px 16px 36px; }
 }
+
+/* inline code, e.g. pip install commands */
+:not(pre) > code { font-family: ui-monospace, Consolas, monospace; font-size: 0.88em; background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; white-space: nowrap; }
